@@ -1,0 +1,54 @@
+SPAM EMAIL CLASSIFIER - EVALUATION REPORT
+==================================================
+Generated on: 2025-11-16 16:39:43
+Number of models evaluated: 3
+
+MODEL: Naive Bayes
+------------------------------
+Accuracy:     0.5000
+Precision:    0.5000
+Recall:       0.3333
+F1-Score:     0.4000
+ROC AUC:      0.5556
+
+Confusion Matrix:
+              Predicted
+              Ham    Spam
+Actual Ham       2      1
+Actual Spam      2      1
+
+MODEL: SVM
+------------------------------
+Accuracy:     0.5000
+Precision:    0.5000
+Recall:       0.3333
+F1-Score:     0.4000
+ROC AUC:      0.5556
+
+Confusion Matrix:
+              Predicted
+              Ham    Spam
+Actual Ham       2      1
+Actual Spam      2      1
+
+MODEL: Ensemble
+------------------------------
+Accuracy:     0.5000
+Precision:    0.5000
+Recall:       0.6667
+F1-Score:     0.5714
+ROC AUC:      0.5556
+
+Confusion Matrix:
+              Predicted
+              Ham    Spam
+Actual Ham       1      2
+Actual Spam      1      2
+
+COMPARISON SUMMARY
+------------------------------
+Best Accuracy: Naive Bayes (0.5000)
+Best Precision: Naive Bayes (0.5000)
+Best Recall: Ensemble (0.6667)
+Best F1 Score: Ensemble (0.5714)
+Best Roc Auc: Naive Bayes (0.5556)
